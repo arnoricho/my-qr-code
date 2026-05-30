@@ -2,7 +2,7 @@
  "redirects": [
  {
  "source": "/:path*",
- "destination": "https://google.com",
+ "destination": "https://www.billetreduc.com/spectacle/voyage-voyage-384509",
  "permanent": false
  }
  ]
